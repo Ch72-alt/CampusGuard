@@ -1,0 +1,894 @@
+{
+  "schema_version": "campusguard-frame-v1",
+  "frame_id": 1,
+  "image_id": "demo",
+  "timestamp_seconds": null,
+  "source": {
+    "input_type": "image",
+    "input_file": "assets\\demo.jpg"
+  },
+  "detection": {
+    "roads": [
+      {
+        "class_name": "person",
+        "confidence": 0.7841,
+        "box": [
+          88.3,
+          4.7,
+          213.5,
+          201.8
+        ]
+      },
+      {
+        "class_name": "motorcycle",
+        "confidence": 0.9313,
+        "box": [
+          63.5,
+          41.9,
+          308.6,
+          226.6
+        ]
+      },
+      {
+        "class_name": "bicycle",
+        "confidence": 0.2744,
+        "box": [
+          308.6,
+          107.8,
+          357.1,
+          145.5
+        ]
+      },
+      {
+        "class_name": "bicycle",
+        "confidence": 0.0088,
+        "box": [
+          334.2,
+          117.7,
+          357.5,
+          146.3
+        ]
+      },
+      {
+        "class_name": "motorcycle",
+        "confidence": 0.0066,
+        "box": [
+          310.3,
+          117.2,
+          357.4,
+          146.4
+        ]
+      },
+      {
+        "class_name": "bicycle",
+        "confidence": 0.0053,
+        "box": [
+          308.2,
+          118.2,
+          330.1,
+          144.5
+        ]
+      }
+    ],
+    "raw_roads": [
+      {
+        "class_name": "person",
+        "confidence": 0.7841,
+        "box": [
+          88.3,
+          4.7,
+          213.5,
+          201.8
+        ]
+      },
+      {
+        "class_name": "motorcycle",
+        "confidence": 0.9313,
+        "box": [
+          63.5,
+          41.9,
+          308.6,
+          226.6
+        ]
+      },
+      {
+        "class_name": "bicycle",
+        "confidence": 0.2744,
+        "box": [
+          308.6,
+          107.8,
+          357.1,
+          145.5
+        ]
+      },
+      {
+        "class_name": "bicycle",
+        "confidence": 0.0088,
+        "box": [
+          334.2,
+          117.7,
+          357.5,
+          146.3
+        ]
+      },
+      {
+        "class_name": "motorcycle",
+        "confidence": 0.0066,
+        "box": [
+          310.3,
+          117.2,
+          357.4,
+          146.4
+        ]
+      },
+      {
+        "class_name": "bicycle",
+        "confidence": 0.0053,
+        "box": [
+          308.2,
+          118.2,
+          330.1,
+          144.5
+        ]
+      }
+    ],
+    "diagnostics": {
+      "version": "V3_head_aware_candidate",
+      "person_boxes_before": 1,
+      "person_boxes_after": 1,
+      "suppressed_people": [],
+      "head_aware_suppressed_people": [],
+      "head_conflict_decisions": [
+        {
+          "group_index": 0,
+          "raw_cross_class": false,
+          "conflict": false,
+          "dominance_applied": false,
+          "winner_class": "with_helmet",
+          "winner_confidence": 0.5181,
+          "opposite_confidence": 0.0
+        }
+      ],
+      "vehicle_boxes": 5,
+      "head_boxes_raw": 1,
+      "head_groups": 1,
+      "grouped_head_duplicates": 0,
+      "conflicting_head_groups": [],
+      "ambiguous_head_ownership": [],
+      "person_without_vehicle": [],
+      "unlinked_head_representatives": [],
+      "weak_person_recovery_attempted": false,
+      "weak_person_recovered_raw": 0,
+      "weak_person_recovered_detections": [],
+      "person_boxes_after_head_aware": 1,
+      "head_prediction_absent": false,
+      "road_conf": 0.25,
+      "helmet_conf": 0.25,
+      "vehicle_conf": 0.005,
+      "vehicle_full_predict_conf": 0.005,
+      "vehicle_crop_conf": 0.005,
+      "vehicle_crop_top": 0.3,
+      "vehicle_crop_used": true,
+      "road_full_class_counts": {
+        "bicycle": 2,
+        "motorcycle": 2,
+        "person": 1
+      },
+      "road_full_raw_class_counts": {
+        "bench": 1,
+        "bicycle": 2,
+        "motorcycle": 2,
+        "person": 11
+      },
+      "vehicle_crop_class_counts": {
+        "bicycle": 3,
+        "motorcycle": 3
+      },
+      "vehicle_crop_raw_class_counts": {
+        "airplane": 1,
+        "bicycle": 3,
+        "bus": 1,
+        "car": 1,
+        "motorcycle": 3,
+        "person": 32,
+        "train": 1,
+        "truck": 4
+      },
+      "vehicle_boxes_full": 4,
+      "vehicle_boxes_crop": 6,
+      "vehicle_boxes_after_merge": 5,
+      "vehicle_crop_detections": [
+        {
+          "class_name": "motorcycle",
+          "confidence": 0.6294,
+          "box": [
+            62.1,
+            81.0,
+            307.8,
+            227.2
+          ]
+        },
+        {
+          "class_name": "bicycle",
+          "confidence": 0.0231,
+          "box": [
+            310.3,
+            117.2,
+            357.4,
+            146.4
+          ]
+        },
+        {
+          "class_name": "bicycle",
+          "confidence": 0.0134,
+          "box": [
+            312.7,
+            117.2,
+            357.2,
+            146.2
+          ]
+        },
+        {
+          "class_name": "motorcycle",
+          "confidence": 0.0126,
+          "box": [
+            65.2,
+            81.6,
+            275.4,
+            224.6
+          ]
+        },
+        {
+          "class_name": "bicycle",
+          "confidence": 0.0088,
+          "box": [
+            334.2,
+            117.7,
+            357.5,
+            146.3
+          ]
+        },
+        {
+          "class_name": "motorcycle",
+          "confidence": 0.0066,
+          "box": [
+            310.3,
+            117.2,
+            357.4,
+            146.4
+          ]
+        }
+      ]
+    },
+    "helmets": [
+      {
+        "class_name": "With Helmet",
+        "confidence": 0.5181,
+        "box": [
+          113.2,
+          2.3,
+          155.8,
+          48.5
+        ]
+      }
+    ],
+    "riders": [
+      {
+        "person": {
+          "class_name": "person",
+          "confidence": 0.7841,
+          "box": [
+            88.3,
+            4.7,
+            213.5,
+            201.8
+          ]
+        },
+        "vehicle": {
+          "class_name": "motorcycle",
+          "confidence": 0.9313,
+          "box": [
+            63.5,
+            41.9,
+            308.6,
+            226.6
+          ]
+        },
+        "vehicle_score": 0.977,
+        "helmet": {
+          "class_name": "With Helmet",
+          "confidence": 0.5181,
+          "box": [
+            113.2,
+            2.3,
+            155.8,
+            48.5
+          ]
+        },
+        "helmet_evidence_score": 0.874,
+        "status": "with_helmet",
+        "reason": "疑似乘车人员头部关联到佩戴头盔检测证据"
+      }
+    ],
+    "unmatched_helmets": [],
+    "decision": {
+      "level": "未发现明确违规",
+      "fired_rules": [
+        "R02"
+      ],
+      "reasons": [
+        "有1名疑似骑行者获得佩戴头盔证据；不代表整幅画面所有人都合规。"
+      ],
+      "facts": {
+        "scene_confirmed": true,
+        "rider_count": 1,
+        "rider_states": {
+          "with_helmet": 1,
+          "without_helmet": 0,
+          "unknown": 0,
+          "review": 0
+        },
+        "unmatched_helmet_boxes": 0,
+        "unmatched_high_confidence_without_helmet": 0,
+        "weak_vehicle_evidence_riders": 0,
+        "high_confidence_threshold": 0.55
+      }
+    },
+    "image_id": "demo"
+  },
+  "association": {
+    "associations": [
+      {
+        "rider_id": "rider1",
+        "person": {
+          "class_name": "person",
+          "confidence": 0.7841,
+          "box": [
+            88.3,
+            4.7,
+            213.5,
+            201.8
+          ]
+        },
+        "vehicle": {
+          "class_name": "motorcycle",
+          "confidence": 0.9313,
+          "box": [
+            63.5,
+            41.9,
+            308.6,
+            226.6
+          ]
+        },
+        "helmet": {
+          "class_name": "With Helmet",
+          "confidence": 0.5181,
+          "box": [
+            113.2,
+            2.3,
+            155.8,
+            48.5
+          ]
+        },
+        "vehicle_score": 0.977,
+        "helmet_evidence_score": 0.874,
+        "status": "with_helmet",
+        "reason": "疑似乘车人员头部关联到佩戴头盔检测证据"
+      }
+    ],
+    "unmatched_helmets": [],
+    "rider_count": 1,
+    "diagnostics": {
+      "version": "V3_head_aware_candidate",
+      "person_boxes_before": 1,
+      "person_boxes_after": 1,
+      "suppressed_people": [],
+      "head_aware_suppressed_people": [],
+      "head_conflict_decisions": [
+        {
+          "group_index": 0,
+          "raw_cross_class": false,
+          "conflict": false,
+          "dominance_applied": false,
+          "winner_class": "with_helmet",
+          "winner_confidence": 0.5181,
+          "opposite_confidence": 0.0
+        }
+      ],
+      "vehicle_boxes": 5,
+      "head_boxes_raw": 1,
+      "head_groups": 1,
+      "grouped_head_duplicates": 0,
+      "conflicting_head_groups": [],
+      "ambiguous_head_ownership": [],
+      "person_without_vehicle": [],
+      "unlinked_head_representatives": [],
+      "weak_person_recovery_attempted": false,
+      "weak_person_recovered_raw": 0,
+      "weak_person_recovered_detections": [],
+      "person_boxes_after_head_aware": 1,
+      "head_prediction_absent": false,
+      "road_conf": 0.25,
+      "helmet_conf": 0.25,
+      "vehicle_conf": 0.005,
+      "vehicle_full_predict_conf": 0.005,
+      "vehicle_crop_conf": 0.005,
+      "vehicle_crop_top": 0.3,
+      "vehicle_crop_used": true,
+      "road_full_class_counts": {
+        "bicycle": 2,
+        "motorcycle": 2,
+        "person": 1
+      },
+      "road_full_raw_class_counts": {
+        "bench": 1,
+        "bicycle": 2,
+        "motorcycle": 2,
+        "person": 11
+      },
+      "vehicle_crop_class_counts": {
+        "bicycle": 3,
+        "motorcycle": 3
+      },
+      "vehicle_crop_raw_class_counts": {
+        "airplane": 1,
+        "bicycle": 3,
+        "bus": 1,
+        "car": 1,
+        "motorcycle": 3,
+        "person": 32,
+        "train": 1,
+        "truck": 4
+      },
+      "vehicle_boxes_full": 4,
+      "vehicle_boxes_crop": 6,
+      "vehicle_boxes_after_merge": 5,
+      "vehicle_crop_detections": [
+        {
+          "class_name": "motorcycle",
+          "confidence": 0.6294,
+          "box": [
+            62.1,
+            81.0,
+            307.8,
+            227.2
+          ]
+        },
+        {
+          "class_name": "bicycle",
+          "confidence": 0.0231,
+          "box": [
+            310.3,
+            117.2,
+            357.4,
+            146.4
+          ]
+        },
+        {
+          "class_name": "bicycle",
+          "confidence": 0.0134,
+          "box": [
+            312.7,
+            117.2,
+            357.2,
+            146.2
+          ]
+        },
+        {
+          "class_name": "motorcycle",
+          "confidence": 0.0126,
+          "box": [
+            65.2,
+            81.6,
+            275.4,
+            224.6
+          ]
+        },
+        {
+          "class_name": "bicycle",
+          "confidence": 0.0088,
+          "box": [
+            334.2,
+            117.7,
+            357.5,
+            146.3
+          ]
+        },
+        {
+          "class_name": "motorcycle",
+          "confidence": 0.0066,
+          "box": [
+            310.3,
+            117.2,
+            357.4,
+            146.4
+          ]
+        }
+      ]
+    }
+  },
+  "fewshot": {
+    "status": "available",
+    "reason": null,
+    "helmet_type": "half-face",
+    "method": "A0",
+    "shot": 5,
+    "predictions": [
+      {
+        "roi_index": 0,
+        "box": [
+          110,
+          0,
+          159,
+          52
+        ],
+        "original_box": [
+          113.2,
+          2.3,
+          155.8,
+          48.5
+        ],
+        "status": "ok",
+        "helmet_type": "half-face",
+        "method": "A0",
+        "shot": 5,
+        "method_name": "ProtoNet 原型网络",
+        "predicted_label": 0,
+        "predicted_name": "正确佩戴",
+        "correct_score": 0.5028028492589097,
+        "incorrect_score": 0.4971971507410902,
+        "distance_correct": 0.7250940799713135,
+        "distance_incorrect": 0.7363055944442749,
+        "fold": 2,
+        "score_note": "相对匹配分数（由距离转换，不是经校准的真实概率）"
+      }
+    ],
+    "note": "相对匹配分数由类别距离转换，不是经校准概率；不覆盖YOLO风险输入。"
+  },
+  "risk": {
+    "schema_version": "m3-parallel-v1",
+    "image_id": "demo",
+    "scene_confirmed": true,
+    "source_id": "campusguard_report3_v3",
+    "rule_result": {
+      "level": "未发现明确违规",
+      "fired_rules": [
+        "R02"
+      ],
+      "reasons": [
+        "检测到佩戴头盔证据(R02)"
+      ],
+      "derivation_trace": [
+        {
+          "rule_id": "R02",
+          "derived_fact": "HasSafeEvidence",
+          "priority": 6,
+          "new_fact": true
+        }
+      ],
+      "facts": {
+        "rider_count": 1
+      }
+    },
+    "head_results": [
+      {
+        "sample_id": "demo:head0",
+        "source_id": "campusguard_report3_v3",
+        "helmet_status": "with_helmet",
+        "helmet_confidence": 0.5181,
+        "scope": "head_prediction",
+        "bn": {
+          "prob_no_helmet": 0.057963,
+          "prob_with_helmet": 0.942037,
+          "available": true,
+          "reason": "success",
+          "model_scope": "matched_head_observations"
+        },
+        "ds": {
+          "available": true,
+          "m_no_helmet": 0.0,
+          "m_with_helmet": 0.9541868932038835,
+          "m_unknown": 0.0458131067961165,
+          "bel_no_helmet": 0.0,
+          "pl_no_helmet": 0.0458131067961165,
+          "bel_with_helmet": 0.9541868932038835,
+          "pl_with_helmet": 1.0,
+          "conflict_k": null,
+          "forced_review": false,
+          "reason": "single_source",
+          "model_scope": "head_prediction",
+          "calibrated_q": 0.9541868932038835
+        },
+        "caveat": "matched-head校准参数；在线框不保证GT匹配"
+      }
+    ],
+    "rider_results": [
+      {
+        "sample_id": "demo:rider0",
+        "source_id": "campusguard_report3_v3",
+        "scope": "v3_rider",
+        "person": {
+          "class_name": "person",
+          "confidence": 0.7841,
+          "box": [
+            88.3,
+            4.7,
+            213.5,
+            201.8
+          ]
+        },
+        "vehicle": {
+          "class_name": "motorcycle",
+          "confidence": 0.9313,
+          "box": [
+            63.5,
+            41.9,
+            308.6,
+            226.6
+          ]
+        },
+        "helmet": {
+          "class_name": "With Helmet",
+          "confidence": 0.5181,
+          "box": [
+            113.2,
+            2.3,
+            155.8,
+            48.5
+          ]
+        },
+        "helmet_status": "with_helmet",
+        "reason": "疑似乘车人员头部关联到佩戴头盔检测证据",
+        "helmet_confidence": 0.5181,
+        "has_helmet_box": true,
+        "helmet_evidence_score": 0.874,
+        "vehicle_score": 0.977,
+        "ownership_ambiguous": false,
+        "bn": {
+          "prob_no_helmet": 0.057963,
+          "prob_with_helmet": 0.942037,
+          "available": true,
+          "reason": "success",
+          "model_scope": "matched_head_observations"
+        },
+        "ds": {
+          "available": true,
+          "m_no_helmet": 0.0,
+          "m_with_helmet": 0.9541868932038835,
+          "m_unknown": 0.0458131067961165,
+          "bel_no_helmet": 0.0,
+          "pl_no_helmet": 0.0458131067961165,
+          "bel_with_helmet": 0.9541868932038835,
+          "pl_with_helmet": 1.0,
+          "conflict_k": null,
+          "forced_review": false,
+          "reason": "single_source",
+          "model_scope": "v3_rider",
+          "calibrated_q": 0.9541868932038835
+        },
+        "needs_review": false,
+        "review_reason": null,
+        "caveat": "候选骑行者几何关联，未做人工真值核实"
+      }
+    ],
+    "v3_decision": {
+      "level": "未发现明确违规",
+      "fired_rules": [
+        "R02"
+      ],
+      "reasons": [
+        "有1名疑似骑行者获得佩戴头盔证据；不代表整幅画面所有人都合规。"
+      ],
+      "facts": {
+        "scene_confirmed": true,
+        "rider_count": 1,
+        "rider_states": {
+          "with_helmet": 1,
+          "without_helmet": 0,
+          "unknown": 0,
+          "review": 0
+        },
+        "unmatched_helmet_boxes": 0,
+        "unmatched_high_confidence_without_helmet": 0,
+        "weak_vehicle_evidence_riders": 0,
+        "high_confidence_threshold": 0.55
+      }
+    },
+    "hybrid_final_decision": {
+      "level": "待复核",
+      "available": true,
+      "needs_review": true,
+      "reasons": [
+        "至少一名候选骑行者证据不足或不一致"
+      ],
+      "reason": "至少一名候选骑行者证据不足或不一致",
+      "review_reasons": [
+        "至少一名候选骑行者证据不足或不一致"
+      ],
+      "decision_basis": [
+        "rider_review"
+      ],
+      "rider_decisions": [
+        {
+          "sample_id": "demo:rider0",
+          "level": "待复核",
+          "needs_review": true,
+          "reasons": [
+            "戴盔检测置信度不足以支持整帧无明确违规结论"
+          ]
+        }
+      ],
+      "method": "rule_constrained_selective_hybrid_v1",
+      "threshold_version": "hybrid-v1-2026-10-25",
+      "thresholds": {
+        "high_confidence": 0.55,
+        "safe_confidence": 0.55,
+        "bn_high": 0.8,
+        "bn_safe": 0.2,
+        "ds_high_belief": 0.75,
+        "ds_safe_belief": 0.75,
+        "max_unknown_mass": 0.25
+      },
+      "evidence_sources": [
+        "campusguard_report3_v3"
+      ],
+      "independent_evidence_fusion": false
+    },
+    "fusion_performed": false,
+    "hybrid_executed": true,
+    "notes": [
+      "规则输出为帧级；BN/D-S输出为单个检测头盔框或V3候选骑行者级，不得混淆统计口径",
+      "BN与D-S来自同一YOLO观测，没有独立证据融合；conflict_k在单源为null",
+      "仅含线上观测，不使用ground_truth_H/matched进行推理",
+      "平行骑行者结果保留V3的person/vehicle/helmet原始检测框，便于审计关联过程",
+      "头盔归属歧义时不把争议头盔强行分配给某一人；相关候选骑行者标记review",
+      "hybrid_enabled=True时执行第3人的规则约束混合决策；fusion_performed仅指独立证据组合"
+    ]
+  },
+  "auxiliary_review": {
+    "policy_version": "fewshot-aux-review-v1",
+    "fewshot_status": "available",
+    "official_level": "待复核",
+    "integrated_level": "待复核",
+    "fewshot_overrode_official_risk": false,
+    "comparison_count": 1,
+    "agreement_count": 1,
+    "mismatch_count": 0,
+    "comparisons": [
+      {
+        "sample_id": "demo:rider0",
+        "official_state": "with_helmet",
+        "fewshot_state": "with_helmet",
+        "box_iou": 1.0,
+        "agreement": true,
+        "reliability": 0.5028028492589097
+      }
+    ],
+    "review_reasons": [
+      "至少一名候选骑行者证据不足或不一致"
+    ],
+    "needs_review": true
+  },
+  "knowledge": {
+    "status": "available",
+    "method": "astar_fixed",
+    "scene_id": "S_demo",
+    "graph": {
+      "scene_id": "S_demo",
+      "scene_confirmed": true,
+      "node_count": 17,
+      "edge_count": 15,
+      "dynamic_node_count": 5,
+      "person_count": 1,
+      "head_evidence_count": 1,
+      "needs_review_count": 2,
+      "ownership_ambiguous_count": 0,
+      "hybrid_needs_review": true
+    },
+    "person_candidates": [
+      "S_demo:P01"
+    ],
+    "queries": [
+      {
+        "qid": "CG_S_demo_S_demo:P01_1",
+        "question": "3跳：该观测提示什么风险候选",
+        "algorithm": "astar_fixed",
+        "status": "no_path",
+        "answer_entity_ids": [],
+        "path_nodes": [],
+        "path_relations": [],
+        "path_hops": null,
+        "expanded_states": 3,
+        "examined_edges": 5,
+        "guard_rejections": 1,
+        "guard_by_rule": {
+          "G4_NEEDS_REVIEW": 1
+        },
+        "runtime_ms": 0.3903
+      },
+      {
+        "qid": "CG_S_demo_S_demo:P01_2",
+        "question": "4跳：依据证据可给出什么建议措施",
+        "algorithm": "astar_fixed",
+        "status": "no_path",
+        "answer_entity_ids": [],
+        "path_nodes": [],
+        "path_relations": [],
+        "path_hops": null,
+        "expanded_states": 3,
+        "examined_edges": 5,
+        "guard_rejections": 1,
+        "guard_by_rule": {
+          "G4_NEEDS_REVIEW": 1
+        },
+        "runtime_ms": 0.2863
+      },
+      {
+        "qid": "CG_S_demo_S_demo:P01_3",
+        "question": "复核：这条证据为什么需要复核",
+        "algorithm": "astar_fixed",
+        "status": "found",
+        "answer_entity_ids": [
+          "REVIEW:low_confidence"
+        ],
+        "path_nodes": [
+          {
+            "id": "S_demo:P01",
+            "type": "PersonCandidate",
+            "scene_id": "S_demo",
+            "needs_review": true,
+            "ownership_ambiguous": false
+          },
+          {
+            "id": "REVIEW:low_confidence",
+            "type": "ReviewReason",
+            "scene_id": "S_demo",
+            "needs_review": false,
+            "ownership_ambiguous": false
+          }
+        ],
+        "path_relations": [
+          "requires_review"
+        ],
+        "path_hops": 1,
+        "expanded_states": 2,
+        "examined_edges": 3,
+        "guard_rejections": 0,
+        "guard_by_rule": {},
+        "runtime_ms": 0.21
+      }
+    ],
+    "found_query_count": 1,
+    "explanations": [
+      "S_demo:P01 → REVIEW:low_confidence（requires_review）"
+    ],
+    "note": "路径只来自当前图谱真实关系；no_path 不等于现实中没有风险。"
+  },
+  "final_result": {
+    "person_count": 1,
+    "vehicle_count": 5,
+    "helmet_box_count": 1,
+    "rider_candidate_count": 1,
+    "fired_rules": [
+      "R02"
+    ],
+    "rule_level": "未发现明确违规",
+    "official_risk_level": "待复核",
+    "integrated_level": "待复核",
+    "needs_review": true,
+    "fewshot_status": "available",
+    "fewshot_mismatch_count": 0,
+    "reasoning_path_count": 1,
+    "recommended_actions": [],
+    "disclaimer": "结果是候选预警或复核线索，不是现实身份认定或执法结论。"
+  },
+  "timings_ms": {
+    "detection_association_ms": 15664.4264,
+    "association_view_ms": 0.0207,
+    "fewshot_ms": 10574.4925,
+    "hybrid_reasoning_ms": 41.4961,
+    "auxiliary_review_ms": 0.0381,
+    "knowledge_graph_ms": 1063.2562,
+    "total_ms": 27343.7962
+  }
+}

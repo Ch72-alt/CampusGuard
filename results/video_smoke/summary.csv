@@ -1,0 +1,4 @@
+﻿frame_id,image_id,timestamp_seconds,rule_level,official_risk_level,integrated_level,needs_review,fired_rules,person_count,vehicle_count,helmet_box_count,rider_candidate_count,fewshot_status,fewshot_mismatch_count,reasoning_path_count,recommended_actions,total_ms
+1,sample:frame000001,0.0,待复核,待复核,待复核,True,R03,1,77,0,1,skipped,0,1,,18775.1091
+2,sample:frame000002,0.04,待复核,待复核,待复核,True,R03,1,76,0,1,skipped,0,1,,1062.8989
+3,sample:frame000003,0.08,待复核,待复核,待复核,True,R03,1,70,0,1,skipped,0,1,,1064.1222

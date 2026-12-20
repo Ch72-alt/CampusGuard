@@ -1,0 +1,17 @@
+# Portable template. Copy to system.local.yaml and replace empty source paths.
+report1_root: ""
+legacy_root: ""
+fewshot_root: ""
+course_report2_root: ""
+
+road_weights: models/yolov10n.pt
+helmet_weights: outputs/train/ebike_v10n/weights/best.pt
+bn_params: reasoning/models/bn_cpt.json
+ds_params: reasoning/models/ds_reliability.json
+static_triples: kg_data/static_triples.jsonl
+
+results_dir: results
+default_fewshot_type: half-face
+default_fewshot_method: A0
+default_kg_method: astar_fixed
+

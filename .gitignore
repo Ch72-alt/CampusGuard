@@ -1,0 +1,24 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 开发工具
+.idea/
+.vscode/
+
+# Python 虚拟环境
+.venv/
+venv/
+
+# 本地私有配置
+configs/system.local.yaml
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# 临时文件
+*.log
+.DS_Store
+Thumbs.db

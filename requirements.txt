@@ -1,0 +1,14 @@
+# Tested in conda environment campus_yolo on Windows 11.
+networkx==3.4.2
+numpy==1.26.4
+opencv-python==4.8.1.78
+pandas==2.2.3
+pillow==10.4.0
+pytest==9.2.0
+PyYAML==6.0.2
+scikit-learn==1.7.2
+streamlit==1.39.0
+torch==2.0.1+cpu
+torchvision==0.15.2+cpu
+ultralytics==8.1.34
+
